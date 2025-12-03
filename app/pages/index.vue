@@ -78,6 +78,7 @@
 			Example Vuetify
 			<v-chip color="blue">SimpleTable</v-chip>
 			<v-chip color="orange">Data from spaceX graphql</v-chip>
+			<!-- <NuxtLink to="/launches">View SpaceX Launches</NuxtLink> -->
 		</h3>
 		<p>There are {{ ships?.length || 0 }} ships.</p>
 		<v-table>
